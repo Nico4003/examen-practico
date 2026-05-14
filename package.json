@@ -1,0 +1,13 @@
+{
+  "name": "examen-practico",
+  "version": "1.0.0",
+  "description": "Ejemplo de Sequelize con SQLite para la tabla Venta",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "sequelize": "^6.32.1",
+    "sqlite3": "^5.1.6"
+  }
+}
